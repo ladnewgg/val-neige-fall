@@ -1,0 +1,794 @@
+{
+  "id": "val-neige",
+  "name": "Val Neige",
+  "center": [
+    6.6,
+    45.3
+  ],
+  "referenceAltitude": 2000,
+  "start": "2027-01-04T00:00:00Z",
+  "hours": 168,
+  "sources": [
+    {
+      "id": "aurora",
+      "name": "Aurora (maille fine 1,3 km)",
+      "weight": 0.5
+    },
+    {
+      "id": "boreal",
+      "name": "Boreal (maille 2,5 km)",
+      "weight": 0.3
+    },
+    {
+      "id": "cirrus",
+      "name": "Cirrus (global 9 km)",
+      "weight": 0.2
+    }
+  ],
+  "pistes": [
+    {
+      "id": "grand-couloir",
+      "name": "Le Grand Couloir",
+      "difficulty": "black",
+      "segmentIds": [
+        "grand-couloir-1",
+        "grand-couloir-2",
+        "grand-couloir-3",
+        "grand-couloir-4"
+      ]
+    },
+    {
+      "id": "soleil-dor",
+      "name": "Soleil d'Or",
+      "difficulty": "red",
+      "segmentIds": [
+        "soleil-dor-1",
+        "soleil-dor-2",
+        "soleil-dor-3",
+        "soleil-dor-4"
+      ]
+    },
+    {
+      "id": "combe-aux-vents",
+      "name": "La Combe aux Vents",
+      "difficulty": "red",
+      "segmentIds": [
+        "combe-aux-vents-1",
+        "combe-aux-vents-2",
+        "combe-aux-vents-3"
+      ]
+    },
+    {
+      "id": "les-cretes",
+      "name": "Les Crêtes",
+      "difficulty": "blue",
+      "segmentIds": [
+        "les-cretes-1",
+        "les-cretes-2",
+        "les-cretes-3"
+      ]
+    },
+    {
+      "id": "bois-joli",
+      "name": "Bois Joli",
+      "difficulty": "green",
+      "segmentIds": [
+        "bois-joli-1",
+        "bois-joli-2",
+        "bois-joli-3"
+      ]
+    },
+    {
+      "id": "retour-station",
+      "name": "Retour Station",
+      "difficulty": "blue",
+      "segmentIds": [
+        "retour-station-1",
+        "retour-station-2",
+        "retour-station-3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "grand-couloir-1",
+      "pisteId": "grand-couloir",
+      "name": "Départ",
+      "altitudeTop": 2900,
+      "altitudeBottom": 2750,
+      "slopeDeg": 22,
+      "aspectDeg": 6,
+      "initialDepthCm": 128,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.588506,
+            45.312576
+          ],
+          [
+            6.588476,
+            45.313417
+          ],
+          [
+            6.588971,
+            45.314219
+          ],
+          [
+            6.58896,
+            45.315058
+          ],
+          [
+            6.589002,
+            45.315893
+          ]
+        ]
+      }
+    },
+    {
+      "id": "grand-couloir-2",
+      "pisteId": "grand-couloir",
+      "name": "Mur",
+      "altitudeTop": 2750,
+      "altitudeBottom": 2600,
+      "slopeDeg": 25,
+      "aspectDeg": 9,
+      "initialDepthCm": 121,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.589002,
+            45.315893
+          ],
+          [
+            6.588914,
+            45.316634
+          ],
+          [
+            6.589127,
+            45.317342
+          ],
+          [
+            6.589436,
+            45.318039
+          ],
+          [
+            6.589644,
+            45.318747
+          ]
+        ]
+      }
+    },
+    {
+      "id": "grand-couloir-3",
+      "pisteId": "grand-couloir",
+      "name": "Traversée",
+      "altitudeTop": 2600,
+      "altitudeBottom": 2450,
+      "slopeDeg": 29,
+      "aspectDeg": 13,
+      "initialDepthCm": 112,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.589644,
+            45.318747
+          ],
+          [
+            6.589896,
+            45.31933
+          ],
+          [
+            6.589936,
+            45.319947
+          ],
+          [
+            6.590225,
+            45.320524
+          ],
+          [
+            6.590422,
+            45.321116
+          ]
+        ]
+      }
+    },
+    {
+      "id": "grand-couloir-4",
+      "pisteId": "grand-couloir",
+      "name": "Arrivée",
+      "altitudeTop": 2450,
+      "altitudeBottom": 2300,
+      "slopeDeg": 21,
+      "aspectDeg": 6,
+      "initialDepthCm": 104,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.590422,
+            45.321116
+          ],
+          [
+            6.590284,
+            45.322008
+          ],
+          [
+            6.590832,
+            45.32285
+          ],
+          [
+            6.590558,
+            45.323753
+          ],
+          [
+            6.590943,
+            45.324607
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soleil-dor-1",
+      "pisteId": "soleil-dor",
+      "name": "Départ",
+      "altitudeTop": 2600,
+      "altitudeBottom": 2425,
+      "slopeDeg": 22,
+      "aspectDeg": 185,
+      "initialDepthCm": 62,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.603831,
+            45.298203
+          ],
+          [
+            6.60387,
+            45.297225
+          ],
+          [
+            6.603793,
+            45.296253
+          ],
+          [
+            6.603267,
+            45.295309
+          ],
+          [
+            6.603349,
+            45.294327
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soleil-dor-2",
+      "pisteId": "soleil-dor",
+      "name": "Mur",
+      "altitudeTop": 2425,
+      "altitudeBottom": 2250,
+      "slopeDeg": 25,
+      "aspectDeg": 170,
+      "initialDepthCm": 55,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.603349,
+            45.294327
+          ],
+          [
+            6.603821,
+            45.29353
+          ],
+          [
+            6.604119,
+            45.292711
+          ],
+          [
+            6.603904,
+            45.291829
+          ],
+          [
+            6.604181,
+            45.291007
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soleil-dor-3",
+      "pisteId": "soleil-dor",
+      "name": "Traversée",
+      "altitudeTop": 2250,
+      "altitudeBottom": 2075,
+      "slopeDeg": 13,
+      "aspectDeg": 167,
+      "initialDepthCm": 48,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.604181,
+            45.291007
+          ],
+          [
+            6.604804,
+            45.289361
+          ],
+          [
+            6.605603,
+            45.287744
+          ],
+          [
+            6.60564,
+            45.286003
+          ],
+          [
+            6.606359,
+            45.284372
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soleil-dor-4",
+      "pisteId": "soleil-dor",
+      "name": "Arrivée",
+      "altitudeTop": 2075,
+      "altitudeBottom": 1900,
+      "slopeDeg": 14,
+      "aspectDeg": 166,
+      "initialDepthCm": 41,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.606359,
+            45.284372
+          ],
+          [
+            6.607164,
+            45.282889
+          ],
+          [
+            6.607247,
+            45.281279
+          ],
+          [
+            6.608044,
+            45.279794
+          ],
+          [
+            6.608528,
+            45.278255
+          ]
+        ]
+      }
+    },
+    {
+      "id": "combe-aux-vents-1",
+      "pisteId": "combe-aux-vents",
+      "name": "Départ",
+      "altitudeTop": 2700,
+      "altitudeBottom": 2500,
+      "slopeDeg": 23,
+      "aspectDeg": 86,
+      "initialDepthCm": 74,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.60894,
+            45.308085
+          ],
+          [
+            6.61045,
+            45.308065
+          ],
+          [
+            6.611949,
+            45.308149
+          ],
+          [
+            6.613445,
+            45.308276
+          ],
+          [
+            6.614942,
+            45.30838
+          ]
+        ]
+      }
+    },
+    {
+      "id": "combe-aux-vents-2",
+      "pisteId": "combe-aux-vents",
+      "name": "Mur",
+      "altitudeTop": 2500,
+      "altitudeBottom": 2300,
+      "slopeDeg": 29,
+      "aspectDeg": 81,
+      "initialDepthCm": 66,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.614942,
+            45.30838
+          ],
+          [
+            6.616104,
+            45.308399
+          ],
+          [
+            6.617218,
+            45.308632
+          ],
+          [
+            6.618338,
+            45.308838
+          ],
+          [
+            6.619494,
+            45.308887
+          ]
+        ]
+      }
+    },
+    {
+      "id": "combe-aux-vents-3",
+      "pisteId": "combe-aux-vents",
+      "name": "Arrivée",
+      "altitudeTop": 2300,
+      "altitudeBottom": 2100,
+      "slopeDeg": 28,
+      "aspectDeg": 91,
+      "initialDepthCm": 58,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.619494,
+            45.308887
+          ],
+          [
+            6.620695,
+            45.308883
+          ],
+          [
+            6.621899,
+            45.30902
+          ],
+          [
+            6.623094,
+            45.308785
+          ],
+          [
+            6.624297,
+            45.308828
+          ]
+        ]
+      }
+    },
+    {
+      "id": "les-cretes-1",
+      "pisteId": "les-cretes",
+      "name": "Départ",
+      "altitudeTop": 2500,
+      "altitudeBottom": 2333,
+      "slopeDeg": 22,
+      "aspectDeg": 283,
+      "initialDepthCm": 52,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.596169,
+            45.304492
+          ],
+          [
+            6.594853,
+            45.304601
+          ],
+          [
+            6.593687,
+            45.305167
+          ],
+          [
+            6.592318,
+            45.305115
+          ],
+          [
+            6.591035,
+            45.305325
+          ]
+        ]
+      }
+    },
+    {
+      "id": "les-cretes-2",
+      "pisteId": "les-cretes",
+      "name": "Mur",
+      "altitudeTop": 2333,
+      "altitudeBottom": 2167,
+      "slopeDeg": 22,
+      "aspectDeg": 270,
+      "initialDepthCm": 47,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.591035,
+            45.305325
+          ],
+          [
+            6.589718,
+            45.30517
+          ],
+          [
+            6.588401,
+            45.305158
+          ],
+          [
+            6.587084,
+            45.305301
+          ],
+          [
+            6.585767,
+            45.305325
+          ]
+        ]
+      }
+    },
+    {
+      "id": "les-cretes-3",
+      "pisteId": "les-cretes",
+      "name": "Arrivée",
+      "altitudeTop": 2167,
+      "altitudeBottom": 2000,
+      "slopeDeg": 17,
+      "aspectDeg": 257,
+      "initialDepthCm": 44,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.585767,
+            45.305325
+          ],
+          [
+            6.584019,
+            45.305208
+          ],
+          [
+            6.582384,
+            45.304747
+          ],
+          [
+            6.580621,
+            45.304678
+          ],
+          [
+            6.578984,
+            45.304224
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bois-joli-1",
+      "pisteId": "bois-joli",
+      "name": "Départ",
+      "altitudeTop": 2000,
+      "altitudeBottom": 1867,
+      "slopeDeg": 28,
+      "aspectDeg": 47,
+      "initialDepthCm": 46,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.584675,
+            45.29461
+          ],
+          [
+            6.585194,
+            45.295044
+          ],
+          [
+            6.586051,
+            45.295223
+          ],
+          [
+            6.586587,
+            45.295645
+          ],
+          [
+            6.587017,
+            45.296146
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bois-joli-2",
+      "pisteId": "bois-joli",
+      "name": "Mur",
+      "altitudeTop": 1867,
+      "altitudeBottom": 1733,
+      "slopeDeg": 22,
+      "aspectDeg": 26,
+      "initialDepthCm": 39,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.587017,
+            45.296146
+          ],
+          [
+            6.587438,
+            45.296827
+          ],
+          [
+            6.58778,
+            45.297534
+          ],
+          [
+            6.588557,
+            45.298092
+          ],
+          [
+            6.588864,
+            45.298811
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bois-joli-3",
+      "pisteId": "bois-joli",
+      "name": "Arrivée",
+      "altitudeTop": 1733,
+      "altitudeBottom": 1600,
+      "slopeDeg": 22,
+      "aspectDeg": 38,
+      "initialDepthCm": 31,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.588864,
+            45.298811
+          ],
+          [
+            6.589318,
+            45.299502
+          ],
+          [
+            6.590196,
+            45.29996
+          ],
+          [
+            6.590716,
+            45.300615
+          ],
+          [
+            6.591459,
+            45.301147
+          ]
+        ]
+      }
+    },
+    {
+      "id": "retour-station-1",
+      "pisteId": "retour-station",
+      "name": "Départ",
+      "altitudeTop": 1900,
+      "altitudeBottom": 1767,
+      "slopeDeg": 26,
+      "aspectDeg": 148,
+      "initialDepthCm": 30,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.602554,
+            45.288322
+          ],
+          [
+            6.603184,
+            45.287875
+          ],
+          [
+            6.603557,
+            45.287315
+          ],
+          [
+            6.603716,
+            45.286661
+          ],
+          [
+            6.604404,
+            45.286239
+          ]
+        ]
+      }
+    },
+    {
+      "id": "retour-station-2",
+      "pisteId": "retour-station",
+      "name": "Mur",
+      "altitudeTop": 1767,
+      "altitudeBottom": 1633,
+      "slopeDeg": 16,
+      "aspectDeg": 132,
+      "initialDepthCm": 19,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.604404,
+            45.286239
+          ],
+          [
+            6.605581,
+            45.285598
+          ],
+          [
+            6.606423,
+            45.284695
+          ],
+          [
+            6.607831,
+            45.284234
+          ],
+          [
+            6.608817,
+            45.283444
+          ]
+        ]
+      }
+    },
+    {
+      "id": "retour-station-3",
+      "pisteId": "retour-station",
+      "name": "Arrivée",
+      "altitudeTop": 1633,
+      "altitudeBottom": 1500,
+      "slopeDeg": 19,
+      "aspectDeg": 129,
+      "initialDepthCm": 14,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.608817,
+            45.283444
+          ],
+          [
+            6.609632,
+            45.28277
+          ],
+          [
+            6.610938,
+            45.282523
+          ],
+          [
+            6.611592,
+            45.281709
+          ],
+          [
+            6.612661,
+            45.281255
+          ]
+        ]
+      }
+    }
+  ]
+}

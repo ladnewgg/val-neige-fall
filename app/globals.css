@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  --background: #eef3f8;
+  --foreground: #0f172a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-feature-settings: "ss01", "cv11";
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Curseur temporel : piste transparente posée sur l'histogramme des chutes. */
+.time-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  width: 100%;
+  height: 56px;
+  margin: 0;
+  cursor: pointer;
+}
+.time-range:focus {
+  outline: none;
+}
+.time-range::-webkit-slider-runnable-track {
+  height: 56px;
+  background: transparent;
+}
+.time-range::-moz-range-track {
+  height: 56px;
+  background: transparent;
+}
+.time-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 56px;
+  border: none;
+  background:
+    radial-gradient(circle at 50% 50%, #0f172a 0 6px, #fff 6.5px 8.5px, transparent 9px),
+    linear-gradient(90deg, transparent 8px, #0f172a 8px 10px, transparent 10px);
+  filter: drop-shadow(0 1px 2px rgb(15 23 42 / 0.35));
+}
+.time-range::-moz-range-thumb {
+  width: 18px;
+  height: 56px;
+  border: none;
+  border-radius: 0;
+  background:
+    radial-gradient(circle at 50% 50%, #0f172a 0 6px, #fff 6.5px 8.5px, transparent 9px),
+    linear-gradient(90deg, transparent 8px, #0f172a 8px 10px, transparent 10px);
+}
+.time-range:focus-visible::-webkit-slider-thumb {
+  background:
+    radial-gradient(circle at 50% 50%, #0284c7 0 6px, #fff 6.5px 8.5px, #0284c7 9px 11px, transparent 11.5px),
+    linear-gradient(90deg, transparent 8px, #0284c7 8px 10px, transparent 10px);
+}
+
+.maplibregl-ctrl-group {
+  border-radius: 12px !important;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 0.12), 0 0 0 1px rgb(15 23 42 / 0.06) !important;
+}
+.maplibregl-ctrl-attrib {
+  font-size: 10px;
+}
+
+@keyframes sheet-in {
+  from { transform: translateY(24px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+@keyframes panel-in {
+  from { transform: translateX(24px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+.anim-sheet { animation: sheet-in 260ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+@media (min-width: 1024px) {
+  .anim-sheet { animation-name: panel-in; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .anim-sheet { animation: none; }
+}
+
+@media (min-width: 1024px) {
+  .maplibregl-ctrl-bottom-right {
+    bottom: 150px;
+  }
+}
